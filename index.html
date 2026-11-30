@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyHub - Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>STUDYHUB</h2>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#students">Students</a>
+            <a href="#statistics">Statistics</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+
+        <header>
+            <div>
+                <h1>Student Dashboard</h1>
+                <p>Welcome to the student management system.</p>
+            </div>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats" id="statistics">
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Students</h3>
+                <p id="active">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Inactive Students</h3>
+                <p id="inactive">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Graduated</h3>
+                <p id="graduated">0</p>
+            </div>
+
+        </section>
+
+       
+        <section class="student-section" id="students">
+
+            <h2>Student Records</h2>
+
+            <div class="controls">
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search student..."
+                >
+
+                <select id="filter">
+                    <option value="All">All Students</option>
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                    <option value="Graduated">Graduated</option>
+                </select>
+
+                <select id="sort">
+                    <option value="default">Sort By</option>
+                    <option value="name">Name A-Z</option>
+                    <option value="reverse">Name Z-A</option>
+                </select>
+
+                <button id="addBtn">+ Add Student</button>
+
+            </div>
+
+            <div class="table-container">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Course</th>
+                            <th>Semester</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+
+                </table>
+            </div>
+
+            <p id="result"></p>
+
+        </section>
+
+        <footer>
+            © 2026 StudyHub Student Management System
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
